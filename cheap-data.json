@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-24T10:12:34.955877+08:00",
+  "updated": "2026-12-25T03:45:44.253778+08:00",
   "prices": {
-    "SCHD": 34.51,
-    "BRK.B": 585.42
+    "SCHD": 34.82,
+    "BRK.B": 587.84
   },
   "detail": [
     {
       "ticker": "SCHD",
-      "price": 34.51,
+      "price": 34.82,
       "zone": "偏贵 / 等待",
       "level": 3,
       "source": "CNBC",
@@ -15,7 +15,7 @@
     },
     {
       "ticker": "BRK.B",
-      "price": 585.42,
+      "price": 587.84,
       "zone": "偏贵 / 等待",
       "level": 3,
       "source": "CNBC",
